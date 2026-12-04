@@ -1,0 +1,2 @@
+# kept byte for byte, with LF line ends: it goes into the Aminet archive as it is
+*.readme -text
