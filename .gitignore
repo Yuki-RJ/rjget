@@ -1,2 +1,5 @@
 # left behind by the build
 rjget.elf
+
+# the Aminet upload: made from rjget and rjget.readme
+aminet/
